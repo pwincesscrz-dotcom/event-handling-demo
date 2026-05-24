@@ -1,0 +1,371 @@
+/* style.css - Event Handling Demo Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 15px;
+}
+
+/* Section Styles */
+.section {
+    background: #f8f9fa;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-left: 4px solid #667eea;
+}
+
+.section h2 {
+    color: #667eea;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.demo-area {
+    padding: 15px;
+    background: white;
+    border-radius: 10px;
+}
+
+/* Button Styles */
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    margin: 5px;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.btn-secondary {
+    background: #718096;
+    color: white;
+}
+
+.btn-success {
+    background: #38a169;
+    color: white;
+}
+
+.btn-danger {
+    background: #e53e3e;
+    color: white;
+}
+
+.btn-warning {
+    background: #ed8936;
+    color: white;
+}
+
+.btn-dark {
+    background: #2d3748;
+    color: white;
+}
+
+.btn-info {
+    background: #4299e1;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Event Panel */
+.event-panel {
+    background: #1a202c;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.event-panel h2 {
+    color: #a0aec0;
+    margin-bottom: 10px;
+}
+
+.event-log {
+    background: #2d3748;
+    color: #a0aec0;
+    padding: 15px;
+    border-radius: 8px;
+    min-height: 150px;
+    max-height: 200px;
+    overflow-y: auto;
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+}
+
+.event-log p {
+    padding: 5px;
+    border-bottom: 1px solid #4a5568;
+    margin: 0;
+}
+
+.event-log .placeholder {
+    color: #718096;
+    text-align: center;
+    font-style: italic;
+}
+
+.clear-btn {
+    margin-top: 10px;
+    padding: 8px 16px;
+    background: #e53e3e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Input Groups */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+.input-group input, .input-group select {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus, .input-group select:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.preview {
+    color: #667eea;
+    font-weight: bold;
+    display: inline-block;
+    margin-left: 10px;
+}
+
+.color-box {
+    width: 100px;
+    height: 100px;
+    background: #e2e8f0;
+    border-radius: 10px;
+    margin-top: 10px;
+    transition: background 0.3s ease;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.status {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.form-row input {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.form-result {
+    margin-top: 15px;
+    padding: 10px;
+    background: #c6f6d5;
+    border-radius: 8px;
+    color: #22543d;
+    display: none;
+}
+
+.form-result.show {
+    display: block;
+}
+
+/* Key Info */
+.key-info {
+    margin-top: 10px;
+    padding: 10px;
+    background: #f0f4ff;
+    border-radius: 8px;
+}
+
+.highlight {
+    color: #667eea;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Mouse Box */
+.mouse-box {
+    width: 200px;
+    height: 150px;
+    background: #667eea;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 10px;
+}
+
+.mouse-box:hover {
+    transform: scale(1.02);
+}
+
+.mouse-box.mouse-over {
+    background: #764ba2;
+    transform: scale(1.05);
+}
+
+.mouse-status {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Focus Input */
+.focus-input {
+    transition: all 0.3s ease;
+}
+
+.focus-input.focused {
+    border-color: #38a169;
+    box-shadow: 0 0 0 3px rgba(56, 161, 105, 0.2);
+    background: #f0fff4;
+}
+
+.focus-status {
+    margin-top: 10px;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Counter Badge */
+.counter-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    background: #667eea;
+    color: white;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+/* Event Buttons */
+.event-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.wheel-counter {
+    padding: 10px;
+    background: #e2e8f0;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Instructions */
+.instructions {
+    background: #f0f4ff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.instructions h3 {
+    color: #667eea;
+    margin-bottom: 10px;
+}
+
+.instructions ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 8px;
+    list-style: none;
+    padding-left: 0;
+}
+
+.instructions li {
+    padding: 5px;
+    color: #4a5568;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+    
+    .form-row {
+        flex-direction: column;
+    }
+    
+    .event-buttons {
+        flex-direction: column;
+    }
+    
+    .btn {
+        width: 100%;
+    }
+}

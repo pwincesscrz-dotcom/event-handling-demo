@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Handling Demo - JavaScript Events Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 JavaScript Event Handling Demo</h1>
+        <p class="subtitle">Explore different types of DOM events and interactivity</p>
+
+        <!-- Event Display Panel -->
+        <div class="event-panel">
+            <h2>📡 Live Event Log</h2>
+            <div id="eventLog" class="event-log">
+                <p class="placeholder">Events will appear here...</p>
+            </div>
+            <button id="clearLogBtn" class="clear-btn">🗑️ Clear Log</button>
+        </div>
+
+        <!-- Section 1: Click Events -->
+        <div class="section">
+            <h2>🖱️ Click Events</h2>
+            <div class="demo-area">
+                <button id="clickBtn" class="btn btn-primary">Click Me!</button>
+                <button id="doubleClickBtn" class="btn btn-secondary">Double Click Me!</button>
+                <button id="clickCountBtn" class="btn btn-info">Click Counter</button>
+                <span id="clickCount" class="counter-badge">0</span>
+            </div>
+        </div>
+
+        <!-- Section 2: Input & Change Events -->
+        <div class="section">
+            <h2>📝 Input & Change Events</h2>
+            <div class="demo-area">
+                <div class="input-group">
+                    <label>Text Input (input event):</label>
+                    <input type="text" id="textInput" placeholder="Type something...">
+                    <p>Live preview: <span id="livePreview" class="preview">-</span></p>
+                </div>
+                <div class="input-group">
+                    <label>Select Dropdown (change event):</label>
+                    <select id="colorSelect">
+                        <option value="">Select a color</option>
+                        <option value="red">Red</option>
+                        <option value="green">Green</option>
+                        <option value="blue">Blue</option>
+                        <option value="purple">Purple</option>
+                    </select>
+                    <div id="colorBox" class="color-box"></div>
+                </div>
+                <div class="input-group">
+                    <label>Checkbox (change event):</label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="agreeCheckbox">
+                        I agree to the terms
+                    </label>
+                    <p id="checkboxStatus" class="status">Not agreed</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 3: Form Submit Event -->
+        <div class="section">
+            <h2>📬 Form Submit Event</h2>
+            <div class="demo-area">
+                <form id="demoForm">
+                    <div class="form-row">
+                        <input type="text" id="formName" placeholder="Enter your name" required>
+                        <input type="email" id="formEmail" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn-success">Submit Form</button>
+                    </div>
+                </form>
+                <div id="formResult" class="form-result"></div>
+            </div>
+        </div>
+
+        <!-- Section 4: Keyboard Events -->
+        <div class="section">
+            <h2>⌨️ Keyboard Events</h2>
+            <div class="demo-area">
+                <div class="input-group">
+                    <label>Press any key in this field:</label>
+                    <input type="text" id="keyInput" placeholder="Press a key...">
+                    <div class="key-info">
+                        <p>Last key pressed: <span id="lastKey" class="highlight">-</span></p>
+                        <p>Key code: <span id="keyCode" class="highlight">-</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 5: Mouse Events -->
+        <div class="section">
+            <h2>🐭 Mouse Events</h2>
+            <div class="demo-area">
+                <div id="mouseBox" class="mouse-box">
+                    Hover over me!
+                </div>
+                <p id="mouseStatus" class="mouse-status">Move mouse over the box above</p>
+            </div>
+        </div>
+
+        <!-- Section 6: Focus & Blur Events -->
+        <div class="section">
+            <h2>🎯 Focus & Blur Events</h2>
+            <div class="demo-area">
+                <div class="input-group">
+                    <label>Focus on this field (highlight effect):</label>
+                    <input type="text" id="focusInput" class="focus-input" placeholder="Click to focus">
+                </div>
+                <div class="input-group">
+                    <label>Another field to test blur:</label>
+                    <input type="text" id="blurInput" class="focus-input" placeholder="Tab to next field">
+                </div>
+                <p id="focusStatus" class="focus-status">Click on the input fields above</p>
+            </div>
+        </div>
+
+        <!-- Section 7: Additional Events -->
+        <div class="section">
+            <h2>✨ Additional Events</h2>
+            <div class="demo-area">
+                <div class="event-buttons">
+                    <button id="contextMenuBtn" class="btn btn-warning">Right Click Me!</button>
+                    <button id="wheelBtn" class="btn btn-dark">Scroll Over Me!</button>
+                    <button id="resetBtn" class="btn btn-danger">Reset All</button>
+                </div>
+                <div id="wheelCounter" class="wheel-counter">Scroll count: 0</div>
+            </div>
+        </div>
+
+        <!-- Instructions Panel -->
+        <div class="instructions">
+            <h3>📖 Event Types Demonstrated:</h3>
+            <ul>
+                <li><strong>click</strong> - Button clicks</li>
+                <li><strong>dblclick</strong> - Double clicks</li>
+                <li><strong>input</strong> - Text input changes</li>
+                <li><strong>change</strong> - Select and checkbox changes</li>
+                <li><strong>submit</strong> - Form submission</li>
+                <li><strong>keyup</strong> - Keyboard key presses</li>
+                <li><strong>mouseover / mouseout</strong> - Mouse hover effects</li>
+                <li><strong>focus / blur</strong> - Input focus changes</li>
+                <li><strong>contextmenu</strong> - Right click menu</li>
+                <li><strong>wheel</strong> - Scroll wheel events</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
